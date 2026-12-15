@@ -1,0 +1,349 @@
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     1
+
+                                                  The MEANS Procedure
+
+Variable           Label                                                                                 N          Mean
+------------------------------------------------------------------------------------------------------------------------
+ObservationNumber                                                                                       26    49.4615385
+TownNumber                                                                                              26    10.1153846
+TractID                                                                                                 26  2409.8461538
+Longitude                                                                                               26   -70.9800769
+Latitude                                                                                                26    42.2819346
+MedV               Vector of Median Values of Owner-Occupied Housing in USD 1000                        26    22.7576923
+CMedV              Vector of Corrected Median Values of Owner-Occupied Housing in USD 1000              26    22.5653846
+Crim               Vector of Per Capita Crime                                                           26     0.3078788
+ZN                 Vector of Proportions of Residential Land Zoned for Lots Over 25,000 Sq Ft per Town  26     5.0192308
+Industry           Vector of Proportions of Non-Retail Business Acres per Town                          25     7.2404000
+Chas               Factor Indicating if Tract Borders Charles River                                     26     0.0384615
+Nox                Vector of Nitric Oxide Concentration (Parts per 10 Million) per town                 26  1154.1900385
+Rooms              Average Number of Rooms per Dwelling                                                 26     6.2103077
+Age                Vector of Proportions of Owner-Occupied Units Built Before 1940                      26    68.4153846
+Distance           Vector of Weighted Distances to Five Boston Employment Centers                       26     4.8312538
+Rad                Vector of Index of Accessibility to Radial Highways per Town                         26     3.9615385
+Tax                Vector of Full Value Property-Tax Rate per USD 10,000 per Town                       24   299.9583333
+PTRatio            Vector of Pupil-Teacher Ratios per Town                                              26    18.2307692
+BProportion        Proportion of Blacks per Town                                                        26   386.6065385
+LStat              Vector of Percentage Values of Lower Status Population                               26    11.7503846
+------------------------------------------------------------------------------------------------------------------------
+
+  Variable           Label                                                                                     Std Dev
+  --------------------------------------------------------------------------------------------------------------------
+  ObservationNumber                                                                                         82.0557034
+  TownNumber                                                                                                14.9835294
+  TractID                                                                                                  698.3547346
+  Longitude                                                                                                  0.0618579
+  Latitude                                                                                                   0.0369909
+  MedV               Vector of Median Values of Owner-Occupied Housing in USD 1000                           5.6073647
+  CMedV              Vector of Corrected Median Values of Owner-Occupied Housing in USD 1000                 5.5377932
+  Crim               Vector of Per Capita Crime                                                              0.3071727
+  ZN                 Vector of Proportions of Residential Land Zoned for Lots Over 25,000 Sq Ft per Town     7.4504775
+  Industry           Vector of Proportions of Non-Retail Business Acres per Town                             2.5205794
+  Chas               Factor Indicating if Tract Borders Charles River                                        0.1961161
+  Nox                Vector of Nitric Oxide Concentration (Parts per 10 Million) per town                 3257.6309703
+  Rooms              Average Number of Rooms per Dwelling                                                    0.4469082
+  Age                Vector of Proportions of Owner-Occupied Units Built Before 1940                        21.0914332
+  Distance           Vector of Weighted Distances to Five Boston Employment Centers                          1.2011813
+  Rad                Vector of Index of Accessibility to Radial Highways per Town                            1.1128619
+  Tax                Vector of Full Value Property-Tax Rate per USD 10,000 per Town                         52.4483010
+  PTRatio            Vector of Pupil-Teacher Ratios per Town                                                 2.3451685
+  BProportion        Proportion of Blacks per Town                                                          22.4373248
+  LStat              Vector of Percentage Values of Lower Status Population                                  6.1198251
+  --------------------------------------------------------------------------------------------------------------------
+
+  Variable           Label                                                                                     Minimum
+  --------------------------------------------------------------------------------------------------------------------
+  ObservationNumber                                                                                          1.0000000
+  TownNumber                                                                                                 0.0000000
+  TractID                                                                                                 2011.0000000
+  Longitude                                                                                                -71.1375000
+  Latitude                                                                                                  42.1530000
+  MedV               Vector of Median Values of Owner-Occupied Housing in USD 1000                          15.0000000
+  CMedV              Vector of Corrected Median Values of Owner-Occupied Housing in USD 1000                15.0000000
+  Crim               Vector of Per Capita Crime                                                              0.0063200
+  ZN                 Vector of Proportions of Residential Land Zoned for Lots Over 25,000 Sq Ft per Town     0.0000000
+  Industry           Vector of Proportions of Non-Retail Business Acres per Town                             2.1800000
+  Chas               Factor Indicating if Tract Borders Charles River                                        0.0000000
+  Nox                Vector of Nitric Oxide Concentration (Parts per 10 Million) per town                    0.4580000
+  Rooms              Average Number of Rooms per Dwelling                                                    5.4560000
+  Age                Vector of Proportions of Owner-Occupied Units Built Before 1940                        29.3000000
+  Distance           Vector of Weighted Distances to Five Boston Employment Centers                          2.1107000
+  Rad                Vector of Index of Accessibility to Radial Highways per Town                            1.0000000
+  Tax                Vector of Full Value Property-Tax Rate per USD 10,000 per Town                        222.0000000
+  PTRatio            Vector of Pupil-Teacher Ratios per Town                                                15.2000000
+  BProportion        Proportion of Blacks per Town                                                         288.9900000
+  LStat              Vector of Percentage Values of Lower Status Population                                  2.9400000
+  --------------------------------------------------------------------------------------------------------------------
+
+  Variable           Label                                                                                     Maximum
+  --------------------------------------------------------------------------------------------------------------------
+  ObservationNumber                                                                                        315.0000000
+  TownNumber                                                                                                59.0000000
+  TractID                                                                                                 4177.0000000
+  Longitude                                                                                                -70.9165000
+  Latitude                                                                                                  42.3170000
+  MedV               Vector of Median Values of Owner-Occupied Housing in USD 1000                          36.2000000
+  CMedV              Vector of Corrected Median Values of Owner-Occupied Housing in USD 1000                36.2000000
+  Crim               Vector of Per Capita Crime                                                              1.0539300
+  ZN                 Vector of Proportions of Residential Land Zoned for Lots Over 25,000 Sq Ft per Town    25.0000000
+  Industry           Vector of Proportions of Non-Retail Business Acres per Town                            10.5900000
+  Chas               Factor Indicating if Tract Borders Charles River                                        1.0000000
+  Nox                Vector of Nitric Oxide Concentration (Parts per 10 Million) per town                 9999.0000000
+  Rooms              Average Number of Rooms per Dwelling                                                    7.1850000
+  Age                Vector of Proportions of Owner-Occupied Units Built Before 1940                       100.0000000
+  Distance           Vector of Weighted Distances to Five Boston Employment Centers                          6.5921000
+  Rad                Vector of Index of Accessibility to Radial Highways per Town                            6.0000000
+  Tax                Vector of Full Value Property-Tax Rate per USD 10,000 per Town                        437.0000000
+  PTRatio            Vector of Pupil-Teacher Ratios per Town                                                21.2000000
+  BProportion        Proportion of Blacks per Town                                                         396.9000000
+  LStat              Vector of Percentage Values of Lower Status Population                                 29.9300000
+  --------------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     2
+
+                                                  The MEANS Procedure
+
+     Variable  Label                                                                  N          Mean       Std Dev
+     --------------------------------------------------------------------------------------------------------------
+     Nox       Vector of Nitric Oxide Concentration (Parts per 10 Million) per town  26  1154.1900385  3257.6309703
+     Industry  Vector of Proportions of Non-Retail Business Acres per Town           25     7.2404000     2.5205794
+     Tax       Vector of Full Value Property-Tax Rate per USD 10,000 per Town        24   299.9583333    52.4483010
+     --------------------------------------------------------------------------------------------------------------
+
+       Variable  Label                                                                      Minimum       Maximum
+       ----------------------------------------------------------------------------------------------------------
+       Nox       Vector of Nitric Oxide Concentration (Parts per 10 Million) per town     0.4580000  9999.0000000
+       Industry  Vector of Proportions of Non-Retail Business Acres per Town              2.1800000    10.5900000
+       Tax       Vector of Full Value Property-Tax Rate per USD 10,000 per Town         222.0000000   437.0000000
+       ----------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     3
+
+                                                   The FREQ Procedure
+
+                                             Proportion of Blacks per Town
+
+                                                                    Cumulative    Cumulative
+                            BProportion    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                                  396.9           6      100.00             6       100.00
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     4
+
+                                                   The FREQ Procedure
+
+                                           Table of Nox by ObservationNumber
+
+                       Nox(Vector of Nitric Oxide Concentration (Parts per 10 Million) per town)
+                                 ObservationNumber
+
+                       Frequency|
+                       Percent  |
+                       Row Pct  |
+                       Col Pct  |      82|     116|     214|  Total
+                       ---------+--------+--------+--------+
+                           9999 |      1 |      1 |      1 |      3
+                                |  33.33 |  33.33 |  33.33 | 100.00
+                                |  33.33 |  33.33 |  33.33 |
+                                | 100.00 | 100.00 | 100.00 |
+                       ---------+--------+--------+--------+
+                       Total           1        1        1        3
+                                   33.33    33.33    33.33   100.00
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     5
+
+                                                  The MEANS Procedure
+
+     Variable  Label                                                                  N          Mean       Std Dev
+     --------------------------------------------------------------------------------------------------------------
+     Nox       Vector of Nitric Oxide Concentration (Parts per 10 Million) per town  26     0.5155000     0.0408854
+     Industry  Vector of Proportions of Non-Retail Business Acres per Town           26     7.8038462     3.7885945
+     Tax       Vector of Full Value Property-Tax Rate per USD 10,000 per Town        26   299.2307692    50.5167756
+     --------------------------------------------------------------------------------------------------------------
+
+       Variable  Label                                                                      Minimum       Maximum
+       ----------------------------------------------------------------------------------------------------------
+       Nox       Vector of Nitric Oxide Concentration (Parts per 10 Million) per town     0.4260000     0.6240000
+       Industry  Vector of Proportions of Non-Retail Business Acres per Town              2.1800000    21.8900000
+       Tax       Vector of Full Value Property-Tax Rate per USD 10,000 per Town         222.0000000   437.0000000
+       ----------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     6
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.BOSTON            Observations          26
+                         Member Type          DATA                   Variables             21
+                         Engine               PARQUET                Indexes               0
+                         Created              12/15/2026 07:34:28    Observation Length    184
+                         Last Modified        12/15/2026 07:34:28    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                               Variables in Creation Order
+
+ #   Variable            Type   Len   Format     Label
+
+ 1   TOWN                Char    24
+ 2   ObservationNumber   Num      8
+ 3   TownNumber          Num      8
+ 4   TractID             Num      8
+ 5   Longitude           Num      8   COMMA9.6
+ 6   Latitude            Num      8   COMMA9.6
+ 7   MedV                Num      8              Vector of Median Values of Owner-Occupied Housing in USD 1000
+ 8   CMedV               Num      8              Vector of Corrected Median Values of Owner-Occupied Housing in USD 1000
+ 9   Crim                Num      8              Vector of Per Capita Crime
+10   ZN                  Num      8              Vector of Proportions of Residential Land Zoned for Lots Over 25,000 Sq
+                                                 Ft per Town
+11   Industry            Num      8              Vector of Proportions of Non-Retail Business Acres per Town
+12   Chas                Num      8              Factor Indicating if Tract Borders Charles River
+13   Nox                 Num      8              Vector of Nitric Oxide Concentration (Parts per 10 Million) per town
+14   Rooms               Num      8              Average Number of Rooms per Dwelling
+15   Age                 Num      8              Vector of Proportions of Owner-Occupied Units Built Before 1940
+16   Distance            Num      8              Vector of Weighted Distances to Five Boston Employment Centers
+17   Rad                 Num      8              Vector of Index of Accessibility to Radial Highways per Town
+18   Tax                 Num      8              Vector of Full Value Property-Tax Rate per USD 10,000 per Town
+19   PTRatio             Num      8              Vector of Pupil-Teacher Ratios per Town
+20   BProportion         Num      8              Proportion of Blacks per Town
+21   LStat               Num      8              Vector of Percentage Values of Lower Status Population
+
+                                                         Part A                   07:34 Tuesday, December 15, 2026     7
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : TractID
+
+                                       N
+         TOWN                        Obs     N            Mean         Std Dev         Minimum         Maximum
+         -----------------------------------------------------------------------------------------------------
+         Lynn                          7     7    2054.0000000       2.1602469    2051.0000000    2057.0000000
+
+         Malden                        1     1    3415.0000000               .    3415.0000000    3415.0000000
+
+         Marblehead                    3     3    2032.0000000       1.0000000    2031.0000000    2033.0000000
+
+         Nahant                        1     1    2011.0000000               .    2011.0000000    2011.0000000
+
+         Quincy                        1     1    4177.0000000               .    4177.0000000    4177.0000000
+
+         Reading                       1     1    3342.0000000               .    3342.0000000    3342.0000000
+
+         Salem                         7     7    2044.0000000       2.1602469    2041.0000000    2047.0000000
+
+         Somerville                    1     1    3509.0000000               .    3509.0000000    3509.0000000
+
+         Swampscott                    2     2    2021.5000000       0.7071068    2021.0000000    2022.0000000
+
+         Waltham                       2     2    3688.5000000       0.7071068    3688.0000000    3689.0000000
+         -----------------------------------------------------------------------------------------------------
+
+                                                         Part B                   07:34 Tuesday, December 15, 2026     8
+
+                                                  The MEANS Procedure
+
+                                 Analysis Variable : Crim Vector of Per Capita Crime
+
+                                       N
+         TOWN                        Obs     N            Mean         Std Dev         Minimum         Maximum
+         -----------------------------------------------------------------------------------------------------
+         Lynn                          7     7       0.7516786       0.1521683       0.6273900       1.0539300
+
+         Malden                        1     1       0.1713400               .       0.1713400       0.1713400
+
+         Marblehead                    3     3       0.0437567       0.0219409       0.0298500       0.0690500
+
+         Nahant                        1     1       0.0063200               .       0.0063200       0.0063200
+
+         Quincy                        1     1       0.3692000               .       0.3692000       0.3692000
+
+         Reading                       1     1       0.0446200               .       0.0446200       0.0446200
+
+         Salem                         7     7       0.1500371       0.0544934       0.0882900       0.2248900
+
+         Somerville                    1     1       0.5577800               .       0.5577800       0.5577800
+
+         Swampscott                    2     2       0.0273000       0.0000141       0.0272900       0.0273100
+
+         Waltham                       2     2       0.1788550       0.0542139       0.1405200       0.2171900
+         -----------------------------------------------------------------------------------------------------
+
+                                                         Part B                   07:34 Tuesday, December 15, 2026     9
+
+                                                                  Average_
+                                             Obs    TOWN            Crim
+
+                                              1     Nahant         0.00632
+                                              2     Swampscott     0.02730
+                                              3     Marblehead     0.04376
+                                              4     Reading        0.04462
+                                              5     Salem          0.15004
+
+                                                         Part B                   07:34 Tuesday, December 15, 2026    10
+
+                                                                  Average_
+                                             Obs    TOWN            Crim
+
+                                              1     Lynn           0.75168
+                                              2     Somerville     0.55778
+                                              3     Quincy         0.36920
+                                              4                    0.30788
+                                              5     Waltham        0.17886
+
+                                                         Part C                   07:34 Tuesday, December 15, 2026    11
+
+                                                  The MEANS Procedure
+
+                 Analysis Variable : MedV Vector of Median Values of Owner-Occupied Housing in USD 1000
+
+    N            Mean         Std Dev         Minimum         Maximum       Lower 95%       Upper 95%            Mode
+                                                                          CL for Mean     CL for Mean
+   ------------------------------------------------------------------------------------------------------------------
+   26      22.7576923       5.6073647      15.0000000      36.2000000      20.4928287      25.0225559      18.2000000
+   ------------------------------------------------------------------------------------------------------------------
+
+                                                         Part C                   07:34 Tuesday, December 15, 2026    12
+
+                                                   The FREQ Procedure
+
+                             Vector of Median Values of Owner-Occupied Housing in USD 1000
+
+                                                                Cumulative    Cumulative
+                               MedV    Frequency     Percent     Frequency      Percent
+                               ---------------------------------------------------------
+                                 15           1        3.85             1         3.85
+                               16.5           1        3.85             2         7.69
+                               17.5           1        3.85             3        11.54
+                               18.1           1        3.85             4        15.38
+                               18.2           2        7.69             6        23.08
+                               18.3           1        3.85             7        26.92
+                               18.9           2        7.69             9        34.62
+                               19.9           1        3.85            10        38.46
+                               20.2           1        3.85            11        42.31
+                               20.4           1        3.85            12        46.15
+                               21.6           1        3.85            13        50.00
+                               21.7           1        3.85            14        53.85
+                               22.4           1        3.85            15        57.69
+                               22.9           1        3.85            16        61.54
+                               23.1           1        3.85            17        65.38
+                               23.8           1        3.85            18        69.23
+                               23.9           1        3.85            19        73.08
+                                 24           1        3.85            20        76.92
+                               27.1           1        3.85            21        80.77
+                               28.1           1        3.85            22        84.62
+                               28.7           1        3.85            23        88.46
+                               33.4           1        3.85            24        92.31
+                               34.7           1        3.85            25        96.15
+                               36.2           1        3.85            26       100.00
+
+                                                    Chi-Square Test
+                                                 for Equal Proportions
+
+                                      Chi-Square                           1.6923
+                                      DF                                       23
+                                      Pr > ChiSq                           1.0000
+
+            WARNING: 100% of the cells have expected counts less than 5. Chi-Square may not be a valid test.
+
+                                                    Sample Size = 26
+

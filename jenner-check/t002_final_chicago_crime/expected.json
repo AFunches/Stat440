@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-15T07:34:34.672783Z",
+  "_captured_run_id": "r_98a8c3b12fc7442289c2c6cf5e19404b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CHICAGOCRIME2010 has 24 observations and 18 variables.",
+    "NOTE: The data set WORK.CHICAGOCRIME2018 has 24 observations and 22 variables.",
+    "NOTE: The data set WORK.CHICAGOCRIME2010_SORTED has 24 observations and 18 variables.",
+    "NOTE: The data set WORK.TOP10CRIMELOCATIONS has 8 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

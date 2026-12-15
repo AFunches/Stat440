@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_midterm_boston",
+  "source_file": "Midterm Project/midterm_funches2.sas",
+  "source_blob_sha": "34f8df7868eb733761b40735edd1001fe464cc72",
+  "source_commit": "43782dc19f2dbf397f16384de23984d9277195cb",
+  "notes": "Boston midterm: 26-row inline sample (first 20 tracts plus the rows with 9999 Nox / missing Industry and Tax); infile path replaced by datalines, analysis steps unchanged."
+}

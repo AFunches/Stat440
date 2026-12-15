@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-15T07:34:30.872202Z",
+  "_captured_run_id": "r_1ff3071b8c5b42b2ad705cbb5759f847",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BOSTON has 26 observations and 21 variables.",
+    "NOTE: The data set WORK.BOSTONCRIM has 11 observations and 4 variables.",
+    "NOTE: The data set WORK.BOSTONCRIM has 11 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
