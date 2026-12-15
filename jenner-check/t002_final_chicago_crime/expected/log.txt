@@ -1,0 +1,716 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Mark Belsis */
+4          /* Final_Project Submission */
+5
+6
+7
+8          /* Read in Chicago Crimes from 2010 (Crimes_-_2010.csv) */
+9          data ChicagoCrime2010;
+10         	infile datalines DSD firstobs=2;
+11         	length CaseNumber $8 Date $22 Block $35 Offense $26 Description $41 LocationType $31 Location $30;
+12         	input CaseNumber $ Date $ Block $ IUCR $ Offense $ Description $ LocationType $ Arrest $ Domestic $ Beat Ward Code $ XCoordinate YCoordinate Year Latitude Longitude Location;
+13         	label CaseNumber = 'Unique ID of case incident'
+14         		Date = 'Date of crime'
+15         		Block = 'Block of incident'
+16         		IUCR = 'Illinois Uniform Crime Reporting code to classify criminal incidents'
+17         		Offense = 'Classification of crime'
+18         		Description = 'More in depth description of the crime'
+19         		LocationType = 'Description of location such as Street, Apartment, Residence, etc.'
+20         		Arrest = 'TRUE or FALSE variable on whether an arrest was made'
+21         		Domestic = 'TRUE or FALSE variable on whether the crime was domestic'
+22         		Beat = 'Indicates beat (police geographical area) in which crime occurred.'
+23         		Ward = 'An numerical ID for a local authority area'
+24         		Year = 'Year of crime';
+25         datalines;
+51         ;
+52         run;
+
+NOTE: The data set WORK.CHICAGOCRIME2010 has 24 observations and 18 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53
+54
+55
+56         /* Read in Chicago Crimes from 2018 (Crimes_-_2018.csv) */
+57         data ChicagoCrime2018;
+58         	infile datalines DSD firstobs=2;
+59         	length ID $8 CaseNumber $8 Date $22 Update $22 Block $35 Offense $26 Description $41 LocationType $31 Location $30;
+60         	input ID $ CaseNumber $ Date $ Block $ IUCR $ Offense $ Description $ LocationType $ Arrest $ Domestic $ Beat District Ward Community Code $ XCoordinate YCoordinate Year Update Latitude Longitude Location;
+61         	label CaseNumber = 'Unique ID of case incident'
+62         		ID= 'ID of observation'
+63         		Code = 'FBI Code of Offense'
+64         		Date = 'Date of crime'
+65         		Update = 'Date crime record was updated'
+66         		Block = 'Block of incident'
+67         		IUCR = 'Illinois Uniform Crime Reporting code to classify criminal incidents'
+68         		Offense = 'Classification of crime'
+69         		Description = 'More in depth description of the crime'
+70         		LocationType = 'Description of location such as Street, Apartment, Residence, etc.'
+71         		Arrest = 'TRUE or FALSE variable on whether an arrest was made'
+72         		Domestic = 'TRUE or FALSE variable on whether the crime was domestic'
+73         		Beat = 'Indicates beat (police geographical area) in which crime occurred.'
+74         		District = 'District Number crime occured in'
+75         		Ward = 'An numerical ID for a local authority area'
+76         		Community = 'Community Crime occured in'
+77         		Year = 'Year of crime';
+78         datalines;
+104        ;
+105        run;
+
+NOTE: The data set WORK.CHICAGOCRIME2018 has 24 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+106
+107
+108
+109        /* Proc Contents for general overview of both datasets */
+110        proc contents data=ChicagoCrime2010;
+111        run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+112
+113        proc contents data=ChicagoCrime2018;
+114        run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+115
+116
+117
+118        /* Proc Sort for both datasets */
+119        proc sort data=ChicagoCrime2010 out=ChicagoCrime2010_Sorted;
+120        	by Date;
+121        run;
+NOTE: There were 24 observations read from the data set WORK.CHICAGOCRIME2010.
+NOTE: The data set WORK.CHICAGOCRIME2010_SORTED has 24 observations and 18 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+122
+123        proc sort data=ChicagoCrime2018 out=ChicagoCrime2018_Sorted;
+124        	by Date;
+125        run;
+NOTE: There were 24 observations read from the data set WORK.CHICAGOCRIME2018.
+NOTE: The data set WORK.CHICAGOCRIME2018_SORTED has 24 observations and 22 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+126
+127
+128
+129        /* Merging both datasets */
+130        data ChicagoCrime;
+131        	merge ChicagoCrime2010_Sorted ChicagoCrime2018_Sorted;
+132        	by Date;
+133        	length CaseNumber $8 ID $8 Date $22 Update $22 Block $35 Offense $26 Description $41 LocationType $31 Location $30;
+134        	label CaseNumber = 'Unique ID of case incident'
+135        		ID= 'ID of observation'
+136        		Code = 'FBI Code of Offense'
+137        		Date = 'Date of crime'
+138        		Update = 'Date crime record was updated'
+139        		Block = 'Block of incident'
+140        		IUCR = 'Illinois Uniform Crime Reporting code to classify criminal incidents'
+141        		Offense = 'Classification of crime'
+142        		Description = 'More in depth description of the crime'
+143        		LocationType = 'Description of location such as Street, Apartment, Residence, etc.'
+144        		Arrest = 'TRUE or FALSE variable on whether an arrest was made'
+145        		Domestic = 'TRUE or FALSE variable on whether the crime was domestic'
+146        		Beat = 'Indicates beat (police geographical area) in which crime occurred.'
+147        		District = 'District Number crime occured in'
+148        		Ward = 'An numerical ID for a local authority area'
+149        		Community = 'Community Crime occured in'
+150        		Year = 'Year of crime';
+151        run;
+
+NOTE: There were 24 observations read from the data set WORK.CHICAGOCRIME2010_SORTED.
+NOTE: There were 24 observations read from the data set WORK.CHICAGOCRIME2018_SORTED.
+NOTE: The data set WORK.CHICAGOCRIME has 48 observations and 22 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+152
+153        proc contents data=ChicagoCrime;
+154        run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+155
+156
+157
+158        /* Data Cleaning and Validation */
+159
+160        /* The two SQL statements below were originally one but were split for easier copying for the results of the report */
+161        proc sql;
+162        select count(*) as n 'Total number of the observations',
+163        	nmiss(CaseNumber) as nm_cn 'Number of the missing values for Case Number',
+164        	nmiss(Date) as nm_date 'Number of the missing values for Date',
+165        	nmiss(Block) as nm_block 'Number of the missing values for Block',
+166        	nmiss(IUCR) as nm_IUCR 'Number of the missing values for IUCR',
+167        	nmiss(Offense) as nm_offense 'Number of the missing values for Offense',
+168        	nmiss(Description) as nm_description 'Number of the missing values for Description',
+169        	nmiss(LocationType) as nm_locationtype 'Number of the missing values for LocationType',
+170        	nmiss(Arrest) as nm_arrest 'Number of the missing values for Arrest',
+171        	nmiss(Domestic) as nm_domestic 'Number of the missing values for Domestic',
+172        	nmiss(Beat) as nm_beat 'Number of the missing values for Beat'
+173
+174        from ChicagoCrime;
+175        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.02 seconds
+      
+
+176
+177
+178
+179        proc sql;
+180        select
+181        	nmiss(Ward) as nm_ward 'Number of the missing values for Ward',
+182        	nmiss(Code) as nm_code 'Number of the missing values for Code',
+183        	nmiss(XCoordinate) as nm_xcoordinate 'Number of the missing values for XCoordinate',
+184        	nmiss(YCoordinate) as nm_ycoordinate 'Number of the missing values for YCoordinate',
+185        	nmiss(Year) as nm_year 'Number of the missing values for Year',
+186        	nmiss(Latitude) as nm_latitude 'Number of the missing values for Latitude',
+187        	nmiss(Longitude) as nm_longitude 'Number of the missing values for Longitude',
+188        	nmiss(Location) as nm_location 'Number of the missing values for Location'
+189        from ChicagoCrime;
+190        quit;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+191
+192        proc print data=ChicagoCrime;
+193        	where CaseNumber is missing;
+194        run;
+NOTE: No observations were selected from data set WORK.CHICAGOCRIME.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+195
+196        proc print data=ChicagoCrime;
+197        	where LocationType is missing;
+198        run;
+
+NOTE: There were 2 observations read from the data set WORK.CHICAGOCRIME.
+      WHERE LocationType is null;
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+199        proc print data=ChicagoCrime;
+200        	where Ward is missing;
+201        run;
+
+NOTE: There were 2 observations read from the data set WORK.CHICAGOCRIME.
+      WHERE Ward is null;
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+202
+203        proc freq data=ChicagoCrime NLEVELS;
+204        	tables _all_ / noprint;
+205        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+206
+207        proc freq data=ChicagoCrime noprint;
+208        	table CaseNumber / out=ChicagoCrime_cases;
+209        run;
+NOTE: The data set WORK.CHICAGOCRIME_CASES has 48 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+210
+211        proc print data=ChicagoCrime_cases;
+212        	where Count > 1;
+213        run;
+NOTE: No observations were selected from data set WORK.CHICAGOCRIME_CASES.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+214
+215        			/*		QUESTIONS		*/
+216        /* Question 1 How might crime rate change across mayor’s near the end of their term? */
+217        title 'Exercise 1';
+218
+219        proc freq data=ChicagoCrime;
+220        	tables Offense*Year / nocol nocum;
+221        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+222
+223        proc freq data=ChicagoCrime;
+224        	tables Year / nocol nocum;
+225        run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+226
+227
+228
+229
+230        /* Question 2 Which wards have the highest crime rate and what type of crimes? Is this consistent across years? */
+231        title 'Exercise 2';
+232
+233        /* 2010 */
+234        title2 'Top 5 Wards: 2010';
+235        proc freq data=ChicagoCrime NOPRINT;
+236        	where Year = 2010;
+237        	tables Ward / nocol nocum out=Freq2010;
+238        run;
+NOTE: The data set WORK.FREQ2010 has 8 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+239
+240        data Freq2010_cleaned;
+241        	set Freq2010;
+242        	where Ward IS NOT MISSING;
+243        run;
+
+NOTE: There were 8 observations read from the data set WORK.FREQ2010.
+      WHERE Ward is not null;
+NOTE: The data set WORK.FREQ2010_CLEANED has 8 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+244
+245        proc sort data=Freq2010_cleaned out=Freq2010_sorted;
+246        	by descending COUNT;
+247        run;
+NOTE: There were 8 observations read from the data set WORK.FREQ2010_CLEANED.
+NOTE: The data set WORK.FREQ2010_SORTED has 8 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+248
+249        proc print data=Freq2010_sorted (obs=5) noobs;
+250        run;
+
+NOTE: There were 5 observations read from the data set WORK.FREQ2010_SORTED.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+251
+252        /* 2018 */
+253        title2 'Top 5 Wards: 2018';
+254        proc freq data=ChicagoCrime NOPRINT;
+255        	where Year = 2018;
+256        	tables Ward / nocol nocum out=Freq2018;
+257        run;
+NOTE: The data set WORK.FREQ2018 has 9 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+258
+259        data Freq2018_cleaned;
+260        	set Freq2018;
+261        	where Ward IS NOT MISSING;
+262        run;
+
+NOTE: There were 8 observations read from the data set WORK.FREQ2018.
+      WHERE Ward is not null;
+NOTE: The data set WORK.FREQ2018_CLEANED has 8 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+263
+264        proc sort data=Freq2018_cleaned out=Freq2018_sorted;
+265        	by descending COUNT;
+266        run;
+NOTE: There were 8 observations read from the data set WORK.FREQ2018_CLEANED.
+NOTE: The data set WORK.FREQ2018_SORTED has 8 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+267
+268        proc print data=Freq2018_sorted (obs=5) noobs;
+269        run;
+
+NOTE: There were 5 observations read from the data set WORK.FREQ2018_SORTED.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+270
+271
+272
+273        /* 2010 */
+274        proc freq data=ChicagoCrime NOPRINT;
+275        	tables Offense*Ward /nocol nocum out = offense2010(drop=Percent);
+276        	where Year = 2010 and Ward in (28,24,42,2,27);
+277        run;
+NOTE: The data set WORK.OFFENSE2010 has 15 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+278
+279        			/* Ward 2 */
+280        title2 'Top 5 Offenses, Ward 2 in 2010';
+281        proc sort data=offense2010 out=offense2010_ward2;
+282        	where Ward = 2;
+283        	by descending Count;
+284        run;
+NOTE: There were 4 observations read from the data set WORK.OFFENSE2010.
+      WHERE Ward=2;
+NOTE: The data set WORK.OFFENSE2010_WARD2 has 4 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+285
+286        proc print data=offense2010_ward2 (obs=5) noobs;
+287        run;
+
+NOTE: There were 4 observations read from the data set WORK.OFFENSE2010_WARD2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+288
+289        			/* Ward 24 */
+290        title2 'Top 5 Offenses, Ward 24 in 2010';
+291        proc sort data=offense2010 out=offense2010_ward24;
+292        	where Ward = 24;
+293        	by descending Count;
+294        run;
+NOTE: There were 4 observations read from the data set WORK.OFFENSE2010.
+      WHERE Ward=24;
+NOTE: The data set WORK.OFFENSE2010_WARD24 has 4 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+295
+296        proc print data=offense2010_ward24 (obs=5) noobs;
+297        run;
+
+NOTE: There were 4 observations read from the data set WORK.OFFENSE2010_WARD24.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+298
+299        			/* Ward 27 */
+300        title2 'Top 5 Offenses, Ward 27 in 2010';
+301        proc sort data=offense2010 out=offense2010_ward27;
+302        	where Ward = 27;
+303        	by descending Count;
+304        run;
+NOTE: There were 2 observations read from the data set WORK.OFFENSE2010.
+      WHERE Ward=27;
+NOTE: The data set WORK.OFFENSE2010_WARD27 has 2 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+305
+306        proc print data=offense2010_ward27 (obs=5) noobs;
+307        run;
+
+NOTE: There were 2 observations read from the data set WORK.OFFENSE2010_WARD27.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+308
+309        			/* Ward 28 */
+310        title2 'Top 5 Offenses, Ward 28 in 2010';
+311        proc sort data=offense2010 out=offense2010_ward28;
+312        	where Ward = 28;
+313        	by descending Count;
+314        run;
+NOTE: There were 4 observations read from the data set WORK.OFFENSE2010.
+      WHERE Ward=28;
+NOTE: The data set WORK.OFFENSE2010_WARD28 has 4 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+315
+316        proc print data=offense2010_ward28 (obs=5) noobs;
+317        run;
+
+NOTE: There were 4 observations read from the data set WORK.OFFENSE2010_WARD28.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+318
+319        			/* Ward 42 */
+320        title2 'Top 5 Offenses, Ward 42 in 2010';
+321        proc sort data=offense2010 out=offense2010_ward42;
+322        	where Ward = 42;
+323        	by descending Count;
+324        run;
+NOTE: There were 1 observations read from the data set WORK.OFFENSE2010.
+      WHERE Ward=42;
+NOTE: The data set WORK.OFFENSE2010_WARD42 has 1 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+325
+326        proc print data=offense2010_ward42 (obs=5) noobs;
+327        run;
+
+NOTE: There were 1 observations read from the data set WORK.OFFENSE2010_WARD42.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+328
+329        /* 2018 */
+330        title2 '2018';
+331        proc freq data=ChicagoCrime NOPRINT;
+332        	tables Offense*Ward /nocol nocum out = offense2018(drop=Percent);
+333        	where Year = 2018 and Ward in (28,24,42,2,27);
+334        run;
+NOTE: The data set WORK.OFFENSE2018 has 14 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+335
+336        			/* Ward 2 */
+337        title2 'Top 5 Offenses, Ward 2 in 2018';
+338        proc sort data=offense2018 out=offense2018_ward2;
+339        	where Ward = 2;
+340        	by descending Count;
+341        run;
+NOTE: There were 3 observations read from the data set WORK.OFFENSE2018.
+      WHERE Ward=2;
+NOTE: The data set WORK.OFFENSE2018_WARD2 has 3 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+342
+343        proc print data=offense2018_ward2 (obs=5) noobs;
+344        run;
+
+NOTE: There were 3 observations read from the data set WORK.OFFENSE2018_WARD2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+345
+346        			/* Ward 24 */
+347        title2 'Top 5 Offenses, Ward 24 in 2018';
+348        proc sort data=offense2018 out=offense2018_ward24;
+349        	where Ward = 24;
+350        	by descending Count;
+351        run;
+NOTE: There were 3 observations read from the data set WORK.OFFENSE2018.
+      WHERE Ward=24;
+NOTE: The data set WORK.OFFENSE2018_WARD24 has 3 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+352
+353        proc print data=offense2018_ward24 (obs=5) noobs;
+354        run;
+
+NOTE: There were 3 observations read from the data set WORK.OFFENSE2018_WARD24.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+355
+356        			/* Ward 27 */
+357        title2 'Top 5 Offenses, Ward 27 in 2018';
+358        proc sort data=offense2018 out=offense2018_ward27;
+359        	where Ward = 27;
+360        	by descending Count;
+361        run;
+NOTE: There were 3 observations read from the data set WORK.OFFENSE2018.
+      WHERE Ward=27;
+NOTE: The data set WORK.OFFENSE2018_WARD27 has 3 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+362
+363        proc print data=offense2018_ward27 (obs=5) noobs;
+364        run;
+
+NOTE: There were 3 observations read from the data set WORK.OFFENSE2018_WARD27.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+365
+366        			/* Ward 28 */
+367        title2 'Top 5 Offenses, Ward 28 in 2018';
+368        proc sort data=offense2018 out=offense2018_ward28;
+369        	where Ward = 28;
+370        	by descending Count;
+371        run;
+NOTE: There were 4 observations read from the data set WORK.OFFENSE2018.
+      WHERE Ward=28;
+NOTE: The data set WORK.OFFENSE2018_WARD28 has 4 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+372
+373        proc print data=offense2018_ward28 (obs=5) noobs;
+374        run;
+
+NOTE: There were 4 observations read from the data set WORK.OFFENSE2018_WARD28.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+375
+376        			/* Ward 42 */
+377        title2 'Top 5 Offenses, Ward 42 in 2018';
+378        proc sort data=offense2018 out=offense2018_ward42;
+379        	where Ward = 42;
+380        	by descending Count;
+381        run;
+NOTE: There were 1 observations read from the data set WORK.OFFENSE2018.
+      WHERE Ward=42;
+NOTE: The data set WORK.OFFENSE2018_WARD42 has 1 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+382
+383        proc print data=offense2018_ward42 (obs=5) noobs;
+384        run;
+
+NOTE: There were 1 observations read from the data set WORK.OFFENSE2018_WARD42.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+385
+386
+387
+388
+389        /* Question 3 Are crimes more likely to occur in a particular location like a street or residence? */
+390        title 'Exercise 3';
+391        proc freq data=ChicagoCrime;
+392        	tables Offense*LocationType /nocol nocum;
+393        run; /*Can combine offense types with multiple levels like airport, cta, hospital etc */
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+394
+395        proc freq data=ChicagoCrime;
+396        	tables LocationType / nocol nocum out=top10crimelocations;
+397        run;
+NOTE: The data set WORK.TOP10CRIMELOCATIONS has 8 observations and 3 variables.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+398
+399        proc sort data=top10crimelocations;
+400        	by descending Count;
+401        run;
+NOTE: There were 8 observations read from the data set WORK.TOP10CRIMELOCATIONS.
+NOTE: The data set WORK.TOP10CRIMELOCATIONS has 8 observations and 3 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+402
+403        proc print data=top10crimelocations (OBS=10) noobs;
+404        run;
+
+NOTE: There were 8 observations read from the data set WORK.TOP10CRIMELOCATIONS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+405
+406
+407
+408
+409

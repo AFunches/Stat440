@@ -1,0 +1,504 @@
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                        Data Set Name        WORK.CHICAGOCRIME2010    Observations          24
+                        Member Type          DATA                     Variables             18
+                        Engine               PARQUET                  Indexes               0
+                        Created              12/15/2026 07:34:31      Observation Length    288
+                        Last Modified        12/15/2026 07:34:31      Deleted Observations  0
+                        Protection                                    Compressed            NO
+                        Data Set Type                                 Sorted                NO
+                        Label
+                        Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  24576
+Max Obs per Page    85
+Filename            /tmp/work/r_98a8c3b12fc7442289c2c6cf5e19404b/work/96c3b6c5-f98d-45f2-b295-dc38b61bb233/chicagocrime2
+                    010.parquet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        3704739
+Access Permission   rw-r--r--
+File Size (bytes)   16055
+
+
+                                      Alphabetic List of Variables and Attributes
+
+        #    Variable        Type    Len    Label
+
+        9    Arrest          Char      8    TRUE or FALSE variable on whether an arrest was made
+       11    Beat            Num       8    Indicates beat (police geographical area) in which crime occurred.
+        3    Block           Char     35    Block of incident
+        1    CaseNumber      Char      8    Unique ID of case incident
+       13    Code            Char      8
+        2    Date            Char     22    Date of crime
+        5    Description     Char     41    More in depth description of the crime
+       10    Domestic        Char      8    TRUE or FALSE variable on whether the crime was domestic
+        8    IUCR            Char      8    Illinois Uniform Crime Reporting code to classify criminal incidents
+       17    Latitude        Num       8
+        7    Location        Char     30
+        6    LocationType    Char     31    Description of location such as Street, Apartment, Residence, etc.
+       18    Longitude       Num       8
+        4    Offense         Char     26    Classification of crime
+       12    Ward            Num       8    An numerical ID for a local authority area
+       14    XCoordinate     Num       8
+       15    YCoordinate     Num       8
+       16    Year            Num       8    Year of crime
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                        Data Set Name        WORK.CHICAGOCRIME2018    Observations          24
+                        Member Type          DATA                     Variables             22
+                        Engine               PARQUET                  Indexes               0
+                        Created              12/15/2026 07:34:31      Observation Length    328
+                        Last Modified        12/15/2026 07:34:31      Deleted Observations  0
+                        Protection                                    Compressed            NO
+                        Data Set Type                                 Sorted                NO
+                        Label
+                        Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  32768
+Max Obs per Page    99
+Filename            /tmp/work/r_98a8c3b12fc7442289c2c6cf5e19404b/work/96c3b6c5-f98d-45f2-b295-dc38b61bb233/chicagocrime2
+                    018.parquet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        3704740
+Access Permission   rw-r--r--
+File Size (bytes)   19500
+
+
+                                      Alphabetic List of Variables and Attributes
+
+        #    Variable        Type    Len    Label
+
+       11    Arrest          Char      8    TRUE or FALSE variable on whether an arrest was made
+       13    Beat            Num       8    Indicates beat (police geographical area) in which crime occurred.
+        5    Block           Char     35    Block of incident
+        2    CaseNumber      Char      8    Unique ID of case incident
+       17    Code            Char      8    FBI Code of Offense
+       16    Community       Num       8    Community Crime occured in
+        3    Date            Char     22    Date of crime
+        7    Description     Char     41    More in depth description of the crime
+       14    District        Num       8    District Number crime occured in
+       12    Domestic        Char      8    TRUE or FALSE variable on whether the crime was domestic
+        1    ID              Char      8    ID of observation
+       10    IUCR            Char      8    Illinois Uniform Crime Reporting code to classify criminal incidents
+       21    Latitude        Num       8
+        9    Location        Char     30
+        8    LocationType    Char     31    Description of location such as Street, Apartment, Residence, etc.
+       22    Longitude       Num       8
+        6    Offense         Char     26    Classification of crime
+        4    Update          Char     22    Date crime record was updated
+       15    Ward            Num       8    An numerical ID for a local authority area
+       18    XCoordinate     Num       8
+       19    YCoordinate     Num       8
+       20    Year            Num       8    Year of crime
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     3
+
+                                                 The CONTENTS Procedure
+
+                         Data Set Name        WORK.CHICAGOCRIME      Observations          48
+                         Member Type          DATA                   Variables             22
+                         Engine               PARQUET                Indexes               0
+                         Created              12/15/2026 07:34:31    Observation Length    328
+                         Last Modified        12/15/2026 07:34:31    Deleted Observations  0
+                         Protection                                  Compressed            NO
+                         Data Set Type                               Sorted                NO
+                         Label
+                         Encoding             utf-8  Unicode (UTF-8)
+
+
+                                            Engine/Host Dependent Information
+
+Data Set Page Size  32768
+Max Obs per Page    99
+Filename            /tmp/work/r_98a8c3b12fc7442289c2c6cf5e19404b/work/96c3b6c5-f98d-45f2-b295-dc38b61bb233/chicagocrime.
+                    parquet
+Release Created     1.5.141
+Host Created        LINUX
+Inode Number        3704747
+Access Permission   rw-r--r--
+File Size (bytes)   20551
+
+
+                                      Alphabetic List of Variables and Attributes
+
+        #    Variable        Type    Len    Label
+
+        9    Arrest          Char      8    TRUE or FALSE variable on whether an arrest was made
+       11    Beat            Num       8    Indicates beat (police geographical area) in which crime occurred.
+        3    Block           Char     35    Block of incident
+        1    CaseNumber      Char      8    Unique ID of case incident
+       13    Code            Char      8    FBI Code of Offense
+       22    Community       Num       8    Community Crime occured in
+        2    Date            Char     22    Date of crime
+        5    Description     Char     41    More in depth description of the crime
+       21    District        Num       8    District Number crime occured in
+       10    Domestic        Char      8    TRUE or FALSE variable on whether the crime was domestic
+       19    ID              Char      8    ID of observation
+        8    IUCR            Char      8    Illinois Uniform Crime Reporting code to classify criminal incidents
+       17    Latitude        Num       8
+        7    Location        Char     30
+        6    LocationType    Char     31    Description of location such as Street, Apartment, Residence, etc.
+       18    Longitude       Num       8
+        4    Offense         Char     26    Classification of crime
+       20    Update          Char     22    Date crime record was updated
+       12    Ward            Num       8    An numerical ID for a local authority area
+       14    XCoordinate     Num       8
+       15    YCoordinate     Num       8
+       16    Year            Num       8    Year of crime
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     4
+
+                Number              Number              Number                               Number    Number
+                of the    Number    of the    Number    of the                               of the    of the    Number
+               missing    of the   missing    of the   missing    Number of     Number of   missing   missing    of the
+Total number    values   missing    values   missing    values  the missing   the missing    values    values   missing
+      of the  for Case    values       for    values       for   values for    values for       for       for    values
+observations    Number  for Date     Block  for IUCR   Offense  Description  LocationType    Arrest  Domestic  for Beat
+-----------------------------------------------------------------------------------------------------------------------
+          48         0         0         0         0         0            0             2         0         0         0
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     5
+
+                                                          Number  Number of    Number
+  Number    Number                              Number    of the        the    of the
+  of the    of the    Number of    Number of    of the   missing    missing   missing
+ missing   missing  the missing  the missing   missing    values     values    values
+  values    values   values for   values for    values       for        for       for
+for Ward  for Code  XCoordinate  YCoordinate  for Year  Latitude  Longitude  Location
+-------------------------------------------------------------------------------------
+       2         0            0            0         0         0          0         0
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     6
+
+          Case                                                                                          Location
+   Obs    Number      Date                      Block                 Offense            Description      Type
+
+     3    HX100111    02/02/2010 03:33:00 PM    003XX W MADISON ST    NARCOTICS            SIMPLE
+    26    JB105111    08/21/2018 07:29:00 PM    049XX W MADISON ST    CRIMINAL DAMAGE      SIMPLE
+
+
+   Obs    Location                   IUCR    Arrest    Domestic    Beat    Ward    Code    XCoordinate    YCoordinate
+
+     3    (41.705015, -87.780266)    0486     true      false      1202     28     08B       1100003        1800003
+    26    (41.720859, -87.773511)    0486     true      true        347      2     08B       1100003        1800003
+
+
+   Obs    Year    Latitude    Longitude    ID          Update                    District    Community
+
+     3    2010     41.7050     -87.7803                                              .            .
+    26    2018     41.7209     -87.7735    12000003    02/10/2018 03:50:01 PM       10           18
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     7
+
+          Case                                                                                  Location
+   Obs    Number      Date                      Block                 Offense    Description      Type
+
+    27    JB105037    08/26/2018 09:48:00 PM    050XX W MADISON ST    ROBBERY      SIMPLE       SIDEWALK
+    42    JB105148    10/27/2018 07:47:00 PM    067XX W MADISON ST    ROBBERY      SIMPLE       STREET
+
+
+   Obs    Location                   IUCR    Arrest    Domestic    Beat    Ward    Code    XCoordinate    YCoordinate
+
+    27    (41.784579, -87.637813)    0486     true      false      2429      .     08B       1100001        1800001
+    42    (41.900935, -87.631736)    0486     true      true        214      .     08B       1100004        1800004
+
+
+   Obs    Year    Latitude    Longitude    ID          Update                    District    Community
+
+    27    2018     41.7846     -87.6378    12000001    02/10/2018 03:50:01 PM       24           23
+    42    2018     41.9009     -87.6317    12000004    02/10/2018 03:50:01 PM        4           54
+
+                                                   The Jenner System              07:34 Tuesday, December 15, 2026     8
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+                                                                                    Missing   Nonmissing
+Variable                                                                 Levels      Levels       Levels
+--------------------------------------------------------------------------------------------------------
+Unique ID of case incident                                                   48           0           48
+Date of crime                                                                48           0           48
+Block of incident                                                            37           0           37
+Classification of crime                                                       8           0            8
+More in depth description of the crime                                        1           0            1
+Description of location such as Street, Apartment, Residence, etc.            8           1            7
+Location                                                                     48           0           48
+Illinois Uniform Crime Reporting code to classify criminal incidents          1           0            1
+TRUE or FALSE variable on whether an arrest was made                          2           0            2
+TRUE or FALSE variable on whether the crime was domestic                      2           0            2
+Indicates beat (police geographical area) in which crime occurred.           47           0           47
+An numerical ID for a local authority area                                    9           1            8
+FBI Code of Offense                                                           1           0            1
+XCoordinate                                                                  24           0           24
+YCoordinate                                                                  24           0           24
+Year of crime                                                                 2           0            2
+Latitude                                                                     48           0           48
+Longitude                                                                    48           0           48
+ID of observation                                                            25           1           24
+Date crime record was updated                                                 2           1            1
+District Number crime occured in                                             14           1           13
+Community Crime occured in                                                   21           1           20
+
+                                                       Exercise 1                 07:34 Tuesday, December 15, 2026     9
+
+                                                   The FREQ Procedure
+
+                                                Table of Offense by Year
+
+                                     Offense(Classification of crime)
+                                                         Year(Year of crime)
+
+                                     Frequency          |
+                                     Percent            |
+                                     Row Pct            |    2010|    2018|  Total
+                                     -------------------+--------+--------+
+                                     ASSAULT            |      4 |      1 |      5
+                                                        |   8.33 |   2.08 |  10.42
+                                                        |  80.00 |  20.00 |
+                                     -------------------+--------+--------+
+                                     BATTERY            |      4 |      3 |      7
+                                                        |   8.33 |   6.25 |  14.58
+                                                        |  57.14 |  42.86 |
+                                     -------------------+--------+--------+
+                                     BURGLARY           |      3 |      3 |      6
+                                                        |   6.25 |   6.25 |  12.50
+                                                        |  50.00 |  50.00 |
+                                     -------------------+--------+--------+
+                                     CRIMINAL DAMAGE    |      2 |      3 |      5
+                                                        |   4.17 |   6.25 |  10.42
+                                                        |  40.00 |  60.00 |
+                                     -------------------+--------+--------+
+                                     MOTOR VEHICLE THEFT|      4 |      6 |     10
+                                                        |   8.33 |  12.50 |  20.83
+                                                        |  40.00 |  60.00 |
+                                     -------------------+--------+--------+
+                                     NARCOTICS          |      3 |      2 |      5
+                                                        |   6.25 |   4.17 |  10.42
+                                                        |  60.00 |  40.00 |
+                                     -------------------+--------+--------+
+                                     ROBBERY            |      1 |      3 |      4
+                                                        |   2.08 |   6.25 |   8.33
+                                                        |  25.00 |  75.00 |
+                                     -------------------+--------+--------+
+                                     THEFT              |      3 |      3 |      6
+                                                        |   6.25 |   6.25 |  12.50
+                                                        |  50.00 |  50.00 |
+                                     -------------------+--------+--------+
+                                     Total                    24       24       48
+                                                           50.00    50.00   100.00
+
+                                                       Exercise 1                 07:34 Tuesday, December 15, 2026    10
+
+                                                   The FREQ Procedure
+
+                                                     Year of crime
+
+                                             Year    Frequency     Percent
+                                             -----------------------------
+                                             2010          24       50.00
+                                             2018          24       50.00
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    11
+                                                   Top 5 Wards: 2010
+
+                                                Ward    COUNT    PERCENT
+
+                                                 28       6      25.0000
+                                                  2       4      16.6667
+                                                 24       4      16.6667
+                                                  5       2       8.3333
+                                                  9       2       8.3333
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    12
+                                                   Top 5 Wards: 2018
+
+                                                Ward    COUNT    PERCENT
+
+                                                 24       6      27.2727
+                                                 28       5      22.7273
+                                                  2       4      18.1818
+                                                 27       3      13.6364
+                                                  5       1       4.5455
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    13
+                                             Top 5 Offenses, Ward 2 in 2010
+
+                                          Offense                Ward    COUNT
+
+                                          ASSAULT                  2       1
+                                          BATTERY                  2       1
+                                          MOTOR VEHICLE THEFT      2       1
+                                          NARCOTICS                2       1
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    14
+                                            Top 5 Offenses, Ward 24 in 2010
+
+                                          Offense                Ward    COUNT
+
+                                          BATTERY                 24       1
+                                          BURGLARY                24       1
+                                          MOTOR VEHICLE THEFT     24       1
+                                          ROBBERY                 24       1
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    15
+                                            Top 5 Offenses, Ward 27 in 2010
+
+                                               Offense     Ward    COUNT
+
+                                               BURGLARY     27       1
+                                               THEFT        27       1
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    16
+                                            Top 5 Offenses, Ward 28 in 2010
+
+                                               Offense      Ward    COUNT
+
+                                               ASSAULT       28       2
+                                               NARCOTICS     28       2
+                                               BURGLARY      28       1
+                                               THEFT         28       1
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    17
+                                            Top 5 Offenses, Ward 42 in 2010
+
+                                          Offense                Ward    COUNT
+
+                                          MOTOR VEHICLE THEFT     42       2
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    18
+                                             Top 5 Offenses, Ward 2 in 2018
+
+                                            Offense            Ward    COUNT
+
+                                            BATTERY              2       2
+                                            CRIMINAL DAMAGE      2       1
+                                            ROBBERY              2       1
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    19
+                                            Top 5 Offenses, Ward 24 in 2018
+
+                                          Offense                Ward    COUNT
+
+                                          MOTOR VEHICLE THEFT     24       3
+                                          BURGLARY                24       2
+                                          THEFT                   24       1
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    20
+                                            Top 5 Offenses, Ward 27 in 2018
+
+                                          Offense                Ward    COUNT
+
+                                          BURGLARY                27       1
+                                          CRIMINAL DAMAGE         27       1
+                                          MOTOR VEHICLE THEFT     27       1
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    21
+                                            Top 5 Offenses, Ward 28 in 2018
+
+                                          Offense                Ward    COUNT
+
+                                          MOTOR VEHICLE THEFT     28       2
+                                          ASSAULT                 28       1
+                                          BATTERY                 28       1
+                                          CRIMINAL DAMAGE         28       1
+
+                                                       Exercise 2                 07:34 Tuesday, December 15, 2026    22
+                                            Top 5 Offenses, Ward 42 in 2018
+
+                                                Offense    Ward    COUNT
+
+                                                 THEFT      42       1
+
+                                                       Exercise 3                 07:34 Tuesday, December 15, 2026    23
+
+                                                   The FREQ Procedure
+
+                                            Table of Offense by LocationType
+
+          Offense(Classification of crime)
+                              LocationType(Description of location such as Street, Apartment, Residence, etc.)
+
+          Frequency          |
+          Percent            |
+          Row Pct            |APARTMEN|CTA TRAI|RESIDENC|RESTAURA|SCHOOL P|SIDEWALK|STREET  |  Total
+                             |T       |N       |E       |NT      |UBLIC BU|        |        |
+                             |        |        |        |        |ILDING  |        |        |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          ASSAULT            |      1 |      0 |      0 |      2 |      0 |      1 |      1 |      5
+                             |   2.17 |   0.00 |   0.00 |   4.35 |   0.00 |   2.17 |   2.17 |  10.87
+                             |  20.00 |   0.00 |   0.00 |  40.00 |   0.00 |  20.00 |  20.00 |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          BATTERY            |      1 |      1 |      0 |      1 |      2 |      2 |      0 |      7
+                             |   2.17 |   2.17 |   0.00 |   2.17 |   4.35 |   4.35 |   0.00 |  15.22
+                             |  14.29 |  14.29 |   0.00 |  14.29 |  28.57 |  28.57 |   0.00 |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          BURGLARY           |      0 |      2 |      1 |      0 |      3 |      0 |      0 |      6
+                             |   0.00 |   4.35 |   2.17 |   0.00 |   6.52 |   0.00 |   0.00 |  13.04
+                             |   0.00 |  33.33 |  16.67 |   0.00 |  50.00 |   0.00 |   0.00 |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          CRIMINAL DAMAGE    |      2 |      1 |      0 |      0 |      0 |      0 |      1 |      4
+                             |   4.35 |   2.17 |   0.00 |   0.00 |   0.00 |   0.00 |   2.17 |   8.70
+                             |  50.00 |  25.00 |   0.00 |   0.00 |   0.00 |   0.00 |  25.00 |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          MOTOR VEHICLE THEFT|      0 |      2 |      0 |      3 |      3 |      0 |      2 |     10
+                             |   0.00 |   4.35 |   0.00 |   6.52 |   6.52 |   0.00 |   4.35 |  21.74
+                             |   0.00 |  20.00 |   0.00 |  30.00 |  30.00 |   0.00 |  20.00 |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          NARCOTICS          |      0 |      0 |      3 |      0 |      1 |      0 |      0 |      4
+                             |   0.00 |   0.00 |   6.52 |   0.00 |   2.17 |   0.00 |   0.00 |   8.70
+                             |   0.00 |   0.00 |  75.00 |   0.00 |  25.00 |   0.00 |   0.00 |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          ROBBERY            |      0 |      1 |      1 |      0 |      0 |      1 |      1 |      4
+                             |   0.00 |   2.17 |   2.17 |   0.00 |   0.00 |   2.17 |   2.17 |   8.70
+                             |   0.00 |  25.00 |  25.00 |   0.00 |   0.00 |  25.00 |  25.00 |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          THEFT              |      1 |      0 |      0 |      1 |      0 |      4 |      0 |      6
+                             |   2.17 |   0.00 |   0.00 |   2.17 |   0.00 |   8.70 |   0.00 |  13.04
+                             |  16.67 |   0.00 |   0.00 |  16.67 |   0.00 |  66.67 |   0.00 |
+          -------------------+--------+--------+--------+--------+--------+--------+--------+
+          Total                     5        7        5        7        9        8        5       46
+                                10.87    15.22    10.87    15.22    19.57    17.39    10.87   100.00
+
+                                                 Frequency Missing = 2
+
+                                                       Exercise 3                 07:34 Tuesday, December 15, 2026    24
+
+                                                   The FREQ Procedure
+
+                           Description of location such as Street, Apartment, Residence, etc.
+
+                                    LocationType              Frequency     Percent
+                                    -----------------------------------------------
+                                    APARTMENT                        5       10.87
+                                    CTA TRAIN                        7       15.22
+                                    RESIDENCE                        5       10.87
+                                    RESTAURANT                       7       15.22
+                                    SCHOOL PUBLIC BUILDING           9       19.57
+                                    SIDEWALK                         8       17.39
+                                    STREET                           5       10.87
+
+                                                 Frequency Missing = 2
+                                                       Exercise 3                 07:34 Tuesday, December 15, 2026    25
+
+                                       LocationType              COUNT    PERCENT
+
+                                       SCHOOL PUBLIC BUILDING      9      19.5652
+                                       SIDEWALK                    8      17.3913
+                                       CTA TRAIN                   7      15.2174
+                                       RESTAURANT                  7      15.2174
+                                       APARTMENT                   5      10.8696
+                                       RESIDENCE                   5      10.8696
+                                       STREET                      5      10.8696
+                                                                   2        .
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_final_chicago_crime",
+  "source_file": "Final Project/440FinalProject.sas",
+  "source_blob_sha": "29745a8c1394fcbcaea3ba1c26232e96c61b170c",
+  "source_commit": "43782dc19f2dbf397f16384de23984d9277195cb",
+  "notes": "Chicago crime final project: 24 mock rows per year inline in the original CSV layout; infile paths replaced by datalines, analysis steps unchanged."
+}
